@@ -1,0 +1,52 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: sans-serif;
+}
+.logo{
+    font-size: 1.5em;
+    color:#ffeb3b;
+    font-weight: bold;
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    background-color: black;
+    align-items: center;
+    padding:15px 40px;
+    border-bottom: 3px solid #333;
+    
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap:30px;
+}
+.nav-links a{
+    text-decoration: none;
+    color:white;
+    transition: 0.3s;
+    font-size: 1.2em;
+}
+.btn-login{
+    background-color: green;
+    color:White;
+    padding:15px 40px;
+    border-radius: 10px;
+    border:none;
+    font-size: 1em;
+    transition:0.3s ease-in;
+    font-weight: bold;
+}
+.btn-login:hover{
+    transform: scale(1.2);
+}
+.content{
+    padding:40px;
+    text-align: center;
+}
